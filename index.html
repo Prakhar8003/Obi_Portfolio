@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Obi | DevOps Engineer</title>
+  <meta name="description" content="Obi – DevOps Engineer portfolio. Cloud, CI/CD, Kubernetes, Terraform, Observability." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Decorative Background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-grad" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#">OBI<span class="accent">.devops</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact" class="btn btn-ghost">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / Tagline -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">DevOps Engineer • SRE Mindset • Cloud Native</p>
+        <h1>Automating delivery, securing pipelines, and scaling reliably.</h1>
+        <p class="subtitle">I turn code into resilient, observable, and continuously delivered systems.
+          CI/CD, Kubernetes, Terraform, and platform engineering are my tools of choice.</p>
+        <div class="cta-group">
+          <a class="btn btn-primary" href="#projects">See Projects</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          <a class="btn" href="#experience">View Experience</a>
+        </div>
+        <div class="badge-row">
+          <span class="badge">Kubernetes</span>
+          <span class="badge">Terraform</span>
+          <span class="badge">GitHub Actions</span>
+          <span class="badge">Docker</span>
+          <span class="badge">Prometheus/Grafana</span>
+        </div>
+        <div class="metrics">
+          <div class="metric"><span class="num">50+ </span><span class="label">Prod Deploys/Month</span></div>
+          <div class="metric"><span class="num">99.95% </span><span class="label">SLOs Met</span></div>
+          <div class="metric"><span class="num"><span class="tilde">~</span>40% </span><span class="label">Lead Time ↓</span></div>
+          <div class="metric"><span class="num">0 </span><span class="label">Critical CVEs</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <!-- Terminal style block -->
+        <div class="terminal">
+          <div class="term-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="title">pipeline.yml — watch</span>
+          </div>
+          <pre class="term-body"><code>$ git push origin main
+⏳ Triggering CI... 
+✔ Build            1m14s
+✔ Test             45s
+✔ Image            32s  (ghcr.io/obi/app:1.2.3)
+✔ Deploy           28s  (prod/us-central)
+✔ Smoke checks     10s
+All green. Shipping value. 🚀
+</code></pre>
+        </div>
+        <!-- Circuit SVG -->
+        <svg class="circuit" viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="rgba(0,255,188,0.35)" stroke-width="2">
+            <path d="M20 20 h120 v60 h80 v60 h120" />
+            <circle cx="20" cy="20" r="4" />
+            <circle cx="260" cy="140" r="6" />
+            <path d="M60 260 h140 v-40 h100 v-60" />
+            <circle cx="60" cy="260" r="4" />
+            <circle cx="400" cy="200" r="4" />
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">A snapshot of DevOps work. These are sample entries—replace with your own.</p>
+
+      <div class="projects-grid">
+        <!-- Card 1 -->
+        <article class="card">
+          <div class="card-head">
+            <span class="chip">Kubernetes</span>
+            <span class="chip">Helm</span>
+          </div>
+          <h3>Multi-Region K8s Platform</h3>
+          <p>Designed a GitOps-driven Kubernetes platform with HA control planes, automated cluster add-ons via Helm, and zero-downtime blue/green deploys.</p>
+          <ul class="card-list">
+            <li>ArgoCD app-of-apps pattern</li>
+            <li>Istio service mesh + mTLS</li>
+            <li>Horizontal Pod Autoscaling</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-small" href="#">Case Study</a>
+            <a class="btn btn-small btn-ghost" href="#">Repo</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <div class="card-head">
+            <span class="chip">Terraform</span>
+            <span class="chip">AWS</span>
+          </div>
+          <h3>Infra as Code Foundation</h3>
+          <p>Built reusable Terraform modules with workspaces, policy checks, and drift detection for scalable, auditable cloud provisioning.</p>
+          <ul class="card-list">
+            <li>VPC, EKS, RDS modules</li>
+            <li>OPA policy guardrails</li>
+            <li>Automated cost tagging</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-small" href="#">Docs</a>
+            <a class="btn btn-small btn-ghost" href="#">Registry</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <div class="card-head">
+            <span class="chip">CI/CD</span>
+            <span class="chip">Docker</span>
+          </div>
+          <h3>Secure CI/CD Pipeline</h3>
+          <p>Implemented a supply-chain secure pipeline with SBOM generation, image signing, and runtime policy enforcement.</p>
+          <ul class="card-list">
+            <li>GitHub Actions + Reusable workflows</li>
+            <li>Trivy & Syft scanning</li>
+            <li>Cosign signatures + policy</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-small" href="#">Write-up</a>
+            <a class="btn btn-small btn-ghost" href="#">Workflow</a>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card">
+          <div class="card-head">
+            <span class="chip">Observability</span>
+            <span class="chip">SRE</span>
+          </div>
+          <h3>Golden Signals Observability</h3>
+          <p>Shipped a unified telemetry stack capturing logs, metrics, traces and SLO dashboards aligned to user journeys.</p>
+          <ul class="card-list">
+            <li>Prometheus + Grafana + Tempo</li>
+            <li>OpenTelemetry pipelines</li>
+            <li>Error budget & burn alerts</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-small" href="#">Dashboards</a>
+            <a class="btn btn-small btn-ghost" href="#">Config</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section alt">
+    <div class="container about">
+      <div class="about-copy">
+        <h2 class="section-title">About Me</h2>
+        <p>Hi, I’m Obi — a DevOps Engineer focused on building reliable delivery platforms. I enjoy simplifying complex releases, codifying infrastructure, and instrumenting systems for clarity.</p>
+        <ul class="about-list">
+          <li>Cloud: AWS, GCP, Azure</li>
+          <li>Containers: Docker, Kubernetes, Helm</li>
+          <li>Automation: Terraform, Ansible</li>
+          <li>CI/CD: GitHub Actions, Jenkins, ArgoCD</li>
+          <li>Observability: Prometheus, Grafana, OpenTelemetry</li>
+          <li>Security: SAST/DAST, image signing, policies</li>
+        </ul>
+      </div>
+      <div class="about-art" aria-hidden="true">
+        <div class="stack">
+          <div class="stack-card">kubectl get pods -A</div>
+          <div class="stack-card">terraform plan -out=tf.plan</div>
+          <div class="stack-card">helm upgrade --install platform ./charts</div>
+          <div class="stack-card">gh workflow run deploy.yml</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-subtitle">Core capabilities across the delivery pipeline.</p>
+
+      <div class="skills-badges">
+        <span class="chip">Platform Engineering</span>
+        <span class="chip">Kubernetes (EKS/GKE/AKS)</span>
+        <span class="chip">GitOps (ArgoCD)</span>
+        <span class="chip">Infrastructure as Code (Terraform)</span>
+        <span class="chip">CI/CD (GitHub Actions/Jenkins)</span>
+        <span class="chip">Security & Compliance</span>
+        <span class="chip">SRE & Reliability</span>
+        <span class="chip">Observability (O11y)</span>
+        <span class="chip">Cost Optimization</span>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>kubectl • terraform • helm • docker • argoCD • github actions • opa • promql • grafana • otel • istio • vault •</span>
+          <span>kubectl • terraform • helm • docker • argoCD • github actions • opa • promql • grafana • otel • istio • vault •</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Experience</h2>
+      <p class="section-subtitle">Sample timeline — replace with your real roles.</p>
+
+      <div class="timeline">
+        <div class="t-item">
+          <div class="t-dot"></div>
+          <div class="t-content">
+            <h3>Senior DevOps Engineer <span class="t-meta">2023 — Present</span></h3>
+            <p>Led platform modernization to Kubernetes with GitOps. Reduced lead time by 40% and improved SLO attainment to 99.95%.</p>
+            <ul>
+              <li>Designed multi-region clusters with workload identity</li>
+              <li>Built reusable CI pipelines and golden paths</li>
+            </ul>
+          </div>
+        </div>
+        <div class="t-item">
+          <div class="t-dot"></div>
+          <div class="t-content">
+            <h3>DevOps Engineer <span class="t-meta">2020 — 2023</span></h3>
+            <p>Scaled IaC with Terraform, introduced policy as code and drift detection, shipped comprehensive observability.</p>
+            <ul>
+              <li>Module registry and environment workspaces</li>
+              <li>Prometheus + Grafana + Tempo stack</li>
+            </ul>
+          </div>
+        </div>
+        <div class="t-item">
+          <div class="t-dot"></div>
+          <div class="t-content">
+            <h3>Systems Engineer <span class="t-meta">2018 — 2020</span></h3>
+            <p>Automated deployments and configuration management, containerized legacy services.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications" class="section">
+    <div class="container">
+      <h2 class="section-title">Certifications</h2>
+      <p class="section-subtitle">Representative badges — replace with yours.</p>
+      <div class="certs-grid">
+        <article class="cert">
+          <div class="cert-badge">CKA</div>
+          <h3>Certified Kubernetes Administrator</h3>
+          <p>Linux Foundation</p>
+        </article>
+        <article class="cert">
+          <div class="cert-badge">CKAD</div>
+          <h3>Certified Kubernetes Application Developer</h3>
+          <p>Linux Foundation</p>
+        </article>
+        <article class="cert">
+          <div class="cert-badge">AWS</div>
+          <h3>AWS Solutions Architect – Associate</h3>
+          <p>Amazon Web Services</p>
+        </article>
+        <article class="cert">
+          <div class="cert-badge">TF</div>
+          <h3>Terraform Associate</h3>
+          <p>HashiCorp</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Testimonials</h2>
+      <p class="section-subtitle">What collaborators say — sample quotes.</p>
+
+      <div class="testimonials">
+        <article class="quote">
+          <p>“Obi turned our fragile delivery into a dependable, observable platform. Deploying daily feels boring — in the best way.”</p>
+          <div class="q-meta">
+            <span class="avatar">A</span>
+            <div>
+              <strong>Anna Lee</strong>
+              <div class="role">Head of Engineering</div>
+            </div>
+          </div>
+        </article>
+        <article class="quote">
+          <p>“Security and speed rarely coexist. Obi made both happen with signed artifacts, policy gates, and blazing pipelines.”</p>
+          <div class="q-meta">
+            <span class="avatar">J</span>
+            <div>
+              <strong>James Patel</strong>
+              <div class="role">Platform Lead</div>
+            </div>
+          </div>
+        </article>
+        <article class="quote">
+          <p>“Clear SLOs, crisp dashboards, and faster recovery. The reliability mindset lifted the entire org.”</p>
+          <div class="q-meta">
+            <span class="avatar">M</span>
+            <div>
+              <strong>Maria Gomez</strong>
+              <div class="role">SRE Manager</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container contact">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-subtitle">Have a project or a platform challenge? Let’s talk.</p>
+
+      <form class="contact-form" action="mailto:obi@example.com" method="post" enctype="text/plain">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Send</button>
+          <a class="btn btn-ghost" href="mailto:obi@example.com">Email directly</a>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Obi — DevOps Engineer. Built with HTML & CSS.</p>
+      <div class="socials">
+        <a href="#" aria-label="GitHub">GH</a>
+        <a href="#" aria-label="LinkedIn">IN</a>
+        <a href="#" aria-label="Twitter/X">X</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Keeps it HTML/CSS primary; tiny inline for current year only
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
